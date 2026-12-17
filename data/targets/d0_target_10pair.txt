@@ -1,0 +1,6 @@
+# D0 target reconstruction A: ten central spacer pairs
+# Reconstructed from the published secondary-structure drawing.
+# Frozen before any optimization was run. Not a recovered digital original
+# and not an experimentally solved structure.
+# Differs from reconstruction B only by the absence of the U31-A100 pair.
+((((((((((((.(((...))))))))))).((((((((((((((((((.((((......))))))))))))((((((....)))))).))))))))))..))))

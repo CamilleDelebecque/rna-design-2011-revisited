@@ -1,0 +1,5 @@
+solver,target_reconstruction,constraint_set,fixed_nt,mutable_nt,seeds_run,exact_target_matches,minimal_motif_nt_changed,full_hairpin_nt_changed,note
+AutoKit solver_a,10-pair,initial GGG only,3,102,3,3,26-30 of 39,42-44,"shape satisfied while recognition sequence altered"
+AutoKit solver_a,10-pair,GGG + both complete hairpins,60,45,3,3,0,0,"target and sequence locks simultaneously satisfiable"
+RNAinverse,10-pair,GGG + both complete hairpins,60,45,3,2,0,0,"one output rejected by independent validation; retained as failure"
+AutoKit solver_a,11-pair,GGG + both complete hairpins,60,45,3,3,0,0,"alternative target also readily solvable"

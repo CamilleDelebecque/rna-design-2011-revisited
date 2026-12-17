@@ -1,0 +1,23 @@
+ViennaRNA 2.8.0, 37 C, dangles=2
+
+Sequence and annotation
+  core length is 105 nt                          ok
+  MS2 motif at 11-24 matches the supplement      ok
+  PP7 motif at 45-69 matches the supplement      ok
+  minimal recognition motifs total 39 nt         ok
+
+Minimum free energy fold of the historical sequence
+  GGGAGGACUCCCACAGUCACUGGGGAGUCCUCGAAUACGAGCUGGGCACAGAAGAUAUGGCUUCGUGCCCAGGAAGUGUUCGCACUUCUCUCGUAUUCGAUUCCC
+  ((((((((((((.(((...)))))))))))(((((((((((((((((((.((((......))))))))))))((((((....)))))).))))))))))).))))  -61.00 kcal/mol
+
+  terminal clamp pairs 1-105 2-104 3-103 4-102   ok
+  MS2 hairpin closes 5-30                        ok
+  PP7 hairpin closes 42-72                       ok
+  U31-A100 present, the 11-pair interpretation   ok
+
+Exact-target probability and mean nucleotide-state error
+  target       computed  published     computed  published
+  10pair          6.90%       6.9%        3.55%      3.55%
+  11pair         48.33%      48.3%        2.53%      2.53%
+
+All checks passed. Every published folding number reproduced.

@@ -1,0 +1,18 @@
+{
+  "note": "1-based inclusive coordinates on D0_core_105nt. Minimal recognition motifs are the aptamer sequences as given in the Science supplement. Full hairpins are the complete stem-loops that contain them.",
+  "MS2": {
+    "minimal_motif": {"start": 11, "end": 24, "length": 14, "sequence": "CCACAGUCACUGGG"},
+    "full_hairpin": {"start": 5, "end": 30},
+    "binding_protein": "MS2 coat protein, expressed as a fused dimer in the ferredoxin fusion",
+    "reference_complex": "PDB 6MSF"
+  },
+  "PP7": {
+    "minimal_motif": {"start": 45, "end": 69, "length": 25, "sequence": "GGCACAGAAGAUAUGGCUUCGUGCC"},
+    "full_hairpin": {"start": 42, "end": 72},
+    "binding_protein": "PP7 coat protein, aggregation-deficient mutant, in the hydrogenase fusion",
+    "reference_complex": "PDB 2QUX"
+  },
+  "minimal_motif_total_nt": 39,
+  "constrained_run_fixed_nt": 60,
+  "constrained_run_mutable_positions": 45
+}
